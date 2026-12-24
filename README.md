@@ -27,6 +27,7 @@ A collection of C++ programs, notes, and mini projects created while learning C+
 - Hashmap
 - Trees
 - BST(Binary Search Tree)
+- Graphs
 - Problem Solving
 
 ---
